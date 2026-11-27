@@ -1,0 +1,4 @@
+option('openssldir', type: 'string', value: '',
+  description: 'OPENSSLDIR: where openssl.cnf, cert.pem and certs/ are looked up at run time. Empty means /etc/ssl')
+option('aes_const_time', type: 'boolean', value: true,
+  description: 'Use the constant-time C AES implementation (OPENSSL_AES_CONST_TIME). Without assembly, the default C AES uses lookup tables (faster, but not cache-timing safe)')
